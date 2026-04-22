@@ -24,3 +24,30 @@
     border-inline: none;
     justify-content: space-between;
 }
+
+/* Area do mobile */
+
+@media (max-width: 768px) {
+
+    .grid{
+        all: unset;
+    }
+
+
+    #secondary{
+        display: flex;
+        max-width: 100vw;
+        flex: 1 1 150px;
+        flex-wrap: wrap;
+    }
+
+    .main-header{
+        
+        #primary{
+            display: flex;
+
+        }
+            
+
+    }
+}

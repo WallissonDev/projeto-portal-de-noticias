@@ -116,3 +116,13 @@ aside img:not(.ad){
     width: 76px;
     height: 76px;
 }
+
+/* Area do mobile */
+
+@media (max-width: 768px) {
+
+    #featured{
+        display: flex;
+        flex-direction: column;
+    }
+}
