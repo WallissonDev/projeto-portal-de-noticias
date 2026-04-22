@@ -121,8 +121,46 @@ aside img:not(.ad){
 
 @media (max-width: 768px) {
 
+    main .container{
+        margin: 5rem;
+    }
+
     #featured{
         display: flex;
         flex-direction: column;
+
+    }
+
+    #weekly {
+        header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            font-size: 0.75rem;
+        }
+
+        & img{
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    #ai {
+        header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            font-size: 0.75rem;
+        }
+        
+        & img{
+            width: 80px;
+        }
+
+    }
+
+    article #article-flex{
+        display: none;
+
     }
 }

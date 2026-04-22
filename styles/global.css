@@ -81,15 +81,7 @@ main{
 
  main{
     display: flex;
-
-    /* grid-template-areas: 
-    "featured"
-    "weekly"
-    "ai aside"; */
                         
     }
 
-   .container{
-        max-width: 100vw;
-   }
 }
